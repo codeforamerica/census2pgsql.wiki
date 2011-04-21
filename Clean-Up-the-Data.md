@@ -1,0 +1,1 @@
+This is going to be about converting the raw census data into something more usable.
