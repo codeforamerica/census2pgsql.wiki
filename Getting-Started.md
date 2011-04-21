@@ -1,0 +1,1 @@
+This is a set of scripts for parsing 2010 U.S. Census data and importing it into a PostGIS database so that is can be more easily queried and analyzed.
