@@ -20,6 +20,7 @@ ruby merge_flat_files.rb
 ## Setup the Database
 Cool, so let's get our database setup while those files are parsing. These directions assume that Postgres is running on same host. You can specify the Postgres host, port, and other things. Typing `man psql` is very helpful.
 
-1. Create a new database. You can do this via the command line by typing `createdb -U myusername census2010`. This will login to Postgres with the `myusername` user and create a database called census2010. More helpful info can be found [here](http://developer.postgresql.org/pgdocs/postgres/tutorial-createdb.html).
+1. Create a new spatial database. Most PostGIS installations will create a template of a spatial database to make it easy to create new ones (like we need to do now). You can create a new database using the spatial template via the command line by typing `createdb -U myusername -T template_postgis census2010`. This command will login to Postgres with the `myusername` user and create a database called census2010 based on a template called template_postgis. (NOTE: The PostGIS template is not always called `template_postgis`, so see what it's called on your system.) More helpful info on createdb can be found [here](http://developer.postgresql.org/pgdocs/postgres/tutorial-createdb.html) and PostGIS table setup [here](http://postgis.refractions.net/docs/ch02.html).
 1. Great. Let's create a new table in our database. We created a handy SQL script to do all of that for you. First go from the `ruby` directory to the `sql` directory. `cd ../sql`
 1. Now run the SQL script by typing `psql -d test -U postgres -f create_census_tables.sql`.
+1. Nice, now we have a table to populate, complete with indexes and a spatial column.
