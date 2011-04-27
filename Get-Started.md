@@ -23,8 +23,8 @@ This setup will help you get up and going with census2pgsql. I'm trying to write
 1. type `mkdir data` to make a new data directory. This is where we'll put the data when we're ready.
 1. Download the raw census data by typing `wget -r ftp://ftp.census.gov/census_2010/01-Redistricting_File--PL_94-171/`. This will put it in a directory called `ftp.census.gov`, basically mirroring the part of the census FTP site.
 1. The data we just downloaded is a bunch of zip files in nested directories. This isn't very easy to work with so let's copy them all into our new `data` directory by typing `find ./ftp.census.gov -name *.zip -exec mv {} /path/to/census2pgsql/data/ \;`. **Be sure to update the path for your data directory!**
-1. Cool, now all of the zip files are in the data directory. See? `cd data` `ls`
-1. Let's unzip all of those files now. `unzip '*.zip'`
+1. Cool, now all of the zip files are in the data directory. See? `cd data; ls`
+1. Let's unzip all of those files now. Make sure you're in the `data` directory. `unzip '*.zip'`
 
 #### Section Summary
 ```cd census2pgsql
