@@ -24,3 +24,10 @@ Cool, so let's get our database setup while those files are parsing. These direc
 1. Great. Let's create a new table in our database. We created a handy SQL script to do all of that for you. First go from the `ruby` directory to the `sql` directory. `cd ../sql`
 1. Now run the SQL script by typing `psql -d test -U postgres -f create_census_tables.sql`.
 1. Nice, now we have a table to populate, complete with indexes and a spatial column.
+
+#### Section Summary
+```
+createdb -U myusername -T template_postgis census2010
+cd ../sql
+psql -d test -U postgres -f create_census_tables.sql
+```
