@@ -16,3 +16,5 @@ The first step is to parse these files into something a little more useable. We'
 cd ../ruby
 ruby merge_flat_files.rb
 ```
+
+Awesome, we have the data cleaned up so let's [[Load the Data Into PostGIS]]!
