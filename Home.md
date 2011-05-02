@@ -4,4 +4,4 @@ Welcome to the census2pgsql wiki!
 
 [[Clean Up the Data]]
 
-[[Load Into PostGIS]]
+[[Load the Data Into PostGIS]]
