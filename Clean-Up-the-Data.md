@@ -17,4 +17,4 @@ cd ../ruby
 ruby merge_flat_files.rb
 ```
 
-Awesome, we have the data cleaned up so let's [[Load the Data Into PostGIS]]!
+Awesome, we have the data cleaned up so let's [[load the data into PostGIS]]!
