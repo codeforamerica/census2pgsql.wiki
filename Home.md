@@ -1,7 +1,5 @@
 Welcome to the census2pgsql wiki!
 
-[[Get Started]]
-
-[[Clean Up the Data]]
-
-[[Load the Data Into PostGIS]]
+1. [[Get Started]]
+1. [[Clean Up the Data]]
+1. [[Load the Data Into PostGIS]]
