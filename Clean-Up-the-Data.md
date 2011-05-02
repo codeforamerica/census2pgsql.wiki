@@ -35,6 +35,7 @@ psql -d mydbname -f create_census_tables.sql
 
 ## Populate the Table
 Now let's populate our table with delicious 2010 census! We're going to do this by doing a `\copy` of our csv files directly into the database. This may take an hour or so, but believe me that this is much faster than doing individual INSERTs.
+
 1. We wrote a handle shell script to automatically iterate through your csv files and `\copy` them into the database. It lives in the `sh` directory so let's go there. `cd ../sh`
 1. We also want to make sure we have the right permissions so that we can execute this file. I'm running this on my local machine so the easiest thing is to use `chmod +x db_copy_merged_csv.sh`.
 1. Cool. Now let's run it. This will probably prompt you for your Postgres user password once per state, which is annoying, but I haven't fixed it yet. But hey, it's open source so YOU can fix it too. =) `./db_copy_merged_csv.sh`
