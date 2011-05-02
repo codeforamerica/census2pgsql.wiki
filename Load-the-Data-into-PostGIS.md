@@ -20,12 +20,15 @@ Now let's populate our table with delicious 2010 census! We're going to do this 
 1. We wrote a handle shell script to automatically iterate through your csv files and `\copy` them into the database. It lives in the `sh` directory so let's go there. `cd ../sh`
 1. We also want to make sure we have the right permissions so that we can execute this file. I'm running this on my local machine so the easiest thing is to use `chmod +x db_copy_merged_csv.sh`.
 1. Cool. Now let's run it. This will probably prompt you for your Postgres user password once per state, which is annoying, but I haven't fixed it yet. But hey, it's open source so YOU can fix it too. =) `./db_copy_merged_csv.sh`
+1. Awesome! You've been really patient and all of the raw data has been loaded into the database. The last step is to set the geometry column based on the interpolated latitude and longitude columns (`INTPTLAT` and `INTPTLON`). Go back to the `sql` directory by typing `cd ../sql` and then run `psql -d mydbname -f set_the_geom.sql`.
 
 #### Section Summary
 ```
 cd ../sh
 chmod +x db_copy_merged_csv.sh
 ./db_copy_merged_csv.sh
+cd ../sql
+psql -d mydbname -f set_the_geom.sql
 ```
 
 ## It's Over!
