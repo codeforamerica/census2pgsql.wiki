@@ -27,7 +27,7 @@ This setup will help you get up and going with census2pgsql. I'm trying to write
 1. Let's unzip all of those files now. Make sure you're in the `data` directory. `unzip '*.zip'`
 
 #### Section Summary
-Copy and past of commands,
+(copy and paste)
 
 ```sh
 cd census2pgsql
