@@ -27,7 +27,10 @@ This setup will help you get up and going with census2pgsql. I'm trying to write
 1. Let's unzip all of those files now. Make sure you're in the `data` directory. `unzip '*.zip'`
 
 #### Section Summary
-```cd census2pgsql
+Copy and past of commands,
+
+```sh
+cd census2pgsql
 mkdir data
 wget -r ftp://ftp.census.gov/census_2010/01-Redistricting_File--PL_94-171/
 find ./ftp.census.gov -name *.zip -exec mv {} ./data/ \;
